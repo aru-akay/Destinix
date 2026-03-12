@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Destinex Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<h1>Destinex Travel Bucket</h1>
+
+<h2>Add Destination</h2>
+
+<form id="uploadForm">
+
+<input type="text" id="name" placeholder="Destination name" required>
+
+<textarea id="description" placeholder="Description"></textarea>
+
+<input type="file" id="image" required>
+
+<button type="submit">Add to Bucket</button>
+
+</form>
+
+<h2>Your Destinations</h2>
+
+<div id="destinations"></div>
+
+<script src="js/api.js"></script>
+
+</body>
+
+</html>
